@@ -1,0 +1,52 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+*.log
+
+# ---- Virtual Environment ----
+.venv/
+env/
+venv/
+ENV/
+
+# ---- Jupyter Notebook ----
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---- System Files ----
+.DS_Store
+Thumbs.db
+
+# ---- VSCode / PyCharm ----
+.vscode/
+.idea/
+
+# ---- Hugging Face / Transformers ----
+# Cache files (models, datasets, tokenizer configs, etc.)
+huggingface/
+.cache/
+*.lock
+
+# ---- Checkpoints / Training Outputs ----
+runs/
+outputs/
+logs/
+checkpoints/
+
+# ---- Environment Files ----
+.env
+*.env
+
+# ---- Build / Packaging ----
+build/
+dist/
+*.spec
+
+# ---- Other ----
+*.bak
+*.tmp
